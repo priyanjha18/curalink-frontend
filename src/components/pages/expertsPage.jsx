@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
-import ExpertCard from "../cards/ExpertCard";
+import ExpertCard from "../cards/expertCard";
 import SkeletonLoader from "../loader/skeleton";
 import { motion } from "framer-motion";
 
